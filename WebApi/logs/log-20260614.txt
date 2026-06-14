@@ -1,0 +1,788 @@
+2026-06-14 12:00:40.369 +05:00 [INF] User profile is available. Using '/Users/burble/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-06-14 12:00:41.010 +05:00 [INF] Executed DbCommand (30ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 12:00:41.044 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 12:00:41.045 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 12:00:41.051 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:00:41.115 +05:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5129: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-06-14 12:01:30.269 +05:00 [INF] User profile is available. Using '/Users/burble/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-06-14 12:01:30.806 +05:00 [INF] Executed DbCommand (25ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 12:01:30.839 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 12:01:30.839 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 12:01:30.845 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:01:30.898 +05:00 [INF] Now listening on: http://localhost:5129
+2026-06-14 12:01:30.899 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-14 12:01:30.899 +05:00 [INF] Hosting environment: Development
+2026-06-14 12:01:30.899 +05:00 [INF] Content root path: /Applications/Ahmad/C#/DotNet/exam10/WebApi
+2026-06-14 12:02:41.310 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/login - application/json 59
+2026-06-14 12:02:41.338 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-06-14 12:02:41.339 +05:00 [INF] Запрос: POST /api/auth/login
+2026-06-14 12:02:41.356 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:02:41.367 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Application.DTOs.Auth.LoginDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:02:41.422 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:02:41.514 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 12:02:41.527 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-14 12:02:41.532 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Login (WebApi) in 163.3195ms
+2026-06-14 12:02:41.533 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:02:41.533 +05:00 [INF] Ответ: 200 для /api/auth/login
+2026-06-14 12:02:41.537 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/login - 200 null application/json; charset=utf-8 228.7195ms
+2026-06-14 12:03:17.931 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/users - null null
+2026-06-14 12:03:17.940 +05:00 [INF] Запрос: GET /api/users
+2026-06-14 12:03:17.946 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-06-14 12:03:17.954 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-06-14 12:03:17.957 +05:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-06-14 12:03:17.959 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 12:03:17.959 +05:00 [INF] Ответ: 401 для /api/users
+2026-06-14 12:03:17.960 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/users - 401 0 null 29.8748ms
+2026-06-14 12:04:11.703 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/users - null null
+2026-06-14 12:04:11.707 +05:00 [INF] Запрос: GET /api/users
+2026-06-14 12:04:11.731 +05:00 [INF] Executing endpoint 'WebApi.Controllers.UsersController.GetAll (WebApi)'
+2026-06-14 12:04:11.741 +05:00 [INF] Route matched with {action = "GetAll", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WebApi.Controllers.UsersController (WebApi).
+2026-06-14 12:04:11.760 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+2026-06-14 12:04:11.763 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 12:04:11.764 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 12:04:11.765 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 12:04:11.766 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Application.DTOs.User.UserDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-14 12:04:11.769 +05:00 [INF] Executed action WebApi.Controllers.UsersController.GetAll (WebApi) in 28.0328ms
+2026-06-14 12:04:11.769 +05:00 [INF] Executed endpoint 'WebApi.Controllers.UsersController.GetAll (WebApi)'
+2026-06-14 12:04:11.769 +05:00 [INF] Ответ: 200 для /api/users
+2026-06-14 12:04:11.770 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/users - 200 null application/json; charset=utf-8 66.5683ms
+2026-06-14 12:04:42.340 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/change-password - application/json 87
+2026-06-14 12:04:42.343 +05:00 [INF] Запрос: POST /api/auth/change-password
+2026-06-14 12:04:42.344 +05:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-06-14 12:04:42.345 +05:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-06-14 12:04:42.348 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-14 12:04:42.348 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 12:04:42.348 +05:00 [INF] Ответ: 401 для /api/auth/change-password
+2026-06-14 12:04:42.349 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/change-password - 401 0 null 9.3179ms
+2026-06-14 12:05:59.186 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/register - application/json 84
+2026-06-14 12:05:59.193 +05:00 [INF] Запрос: POST /api/auth/register
+2026-06-14 12:05:59.194 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 12:05:59.213 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Application.DTOs.Auth.RegisterDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:05:59.241 +05:00 [INF] Executed DbCommand (10ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:05:59.245 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-06-14 12:05:59.246 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Register (WebApi) in 32.1024ms
+2026-06-14 12:05:59.246 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 12:05:59.246 +05:00 [INF] Ответ: 400 для /api/auth/register
+2026-06-14 12:05:59.246 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/register - 400 null text/plain; charset=utf-8 61.0049ms
+2026-06-14 12:06:07.095 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/register - application/json 84
+2026-06-14 12:06:07.096 +05:00 [INF] Запрос: POST /api/auth/register
+2026-06-14 12:06:07.096 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 12:06:07.096 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Application.DTOs.Auth.RegisterDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:06:07.114 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:06:07.167 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 12:06:07.170 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:06:07.221 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?', @p12='?' (DbType = Boolean), @p13='?', @p14='?' (DbType = DateTime), @p15='?', @p16='?' (DbType = Boolean), @p17='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "Email", "EmailConfirmed", "FullName", "LockoutEnabled", "LockoutEnd", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "ResetCode", "ResetCodeExpiresAt", "SecurityStamp", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17);
+2026-06-14 12:06:07.230 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 12:06:07.238 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@p='?', @p1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."UserId", a."RoleId"
+FROM "AspNetUserRoles" AS a
+WHERE a."UserId" = @p AND a."RoleId" = @p1
+LIMIT 1
+2026-06-14 12:06:07.240 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 12:06:07.245 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 12:06:07.246 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:06:07.261 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p19='?', @p2='?' (DbType = Int32), @p3='?', @p20='?', @p4='?', @p5='?' (DbType = Boolean), @p6='?', @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTime), @p9='?', @p10='?', @p11='?', @p12='?', @p13='?' (DbType = Boolean), @p14='?', @p15='?' (DbType = DateTime), @p16='?', @p17='?' (DbType = Boolean), @p18='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUserRoles" ("RoleId", "UserId")
+VALUES (@p0, @p1);
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p2, "ConcurrencyStamp" = @p3, "Email" = @p4, "EmailConfirmed" = @p5, "FullName" = @p6, "LockoutEnabled" = @p7, "LockoutEnd" = @p8, "NormalizedEmail" = @p9, "NormalizedUserName" = @p10, "PasswordHash" = @p11, "PhoneNumber" = @p12, "PhoneNumberConfirmed" = @p13, "ResetCode" = @p14, "ResetCodeExpiresAt" = @p15, "SecurityStamp" = @p16, "TwoFactorEnabled" = @p17, "UserName" = @p18
+WHERE "Id" = @p19 AND "ConcurrencyStamp" = @p20;
+2026-06-14 12:06:07.265 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-06-14 12:06:07.265 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Register (WebApi) in 169.0027ms
+2026-06-14 12:06:07.265 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 12:06:07.266 +05:00 [INF] Ответ: 200 для /api/auth/register
+2026-06-14 12:06:07.266 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/register - 200 null text/plain; charset=utf-8 170.9254ms
+2026-06-14 12:07:23.020 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/login - application/json 58
+2026-06-14 12:07:23.022 +05:00 [INF] Запрос: POST /api/auth/login
+2026-06-14 12:07:23.022 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:07:23.023 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Application.DTOs.Auth.LoginDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:07:23.050 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:07:23.101 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 12:07:23.102 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-14 12:07:23.102 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Login (WebApi) in 79.1048ms
+2026-06-14 12:07:23.102 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:07:23.102 +05:00 [INF] Ответ: 200 для /api/auth/login
+2026-06-14 12:07:23.103 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/login - 200 null application/json; charset=utf-8 84.1007ms
+2026-06-14 12:08:01.965 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/change-password - application/json 93
+2026-06-14 12:08:01.967 +05:00 [INF] Запрос: POST /api/auth/change-password
+2026-06-14 12:08:01.968 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-14 12:08:01.968 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 12:08:01.968 +05:00 [INF] Ответ: 401 для /api/auth/change-password
+2026-06-14 12:08:01.969 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/change-password - 401 0 null 3.9342ms
+2026-06-14 12:09:04.557 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/login - application/json 58
+2026-06-14 12:09:04.566 +05:00 [INF] Запрос: POST /api/auth/login
+2026-06-14 12:09:04.568 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:09:04.568 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Application.DTOs.Auth.LoginDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:09:04.584 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:09:04.631 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 12:09:04.632 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-14 12:09:04.632 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Login (WebApi) in 63.3593ms
+2026-06-14 12:09:04.632 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:09:04.632 +05:00 [INF] Ответ: 200 для /api/auth/login
+2026-06-14 12:09:04.632 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/login - 200 null application/json; charset=utf-8 76.1561ms
+2026-06-14 12:09:54.752 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/change-password - application/json 93
+2026-06-14 12:09:54.754 +05:00 [INF] Запрос: POST /api/auth/change-password
+2026-06-14 12:09:54.755 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-14 12:09:54.755 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 12:09:54.755 +05:00 [INF] Ответ: 401 для /api/auth/change-password
+2026-06-14 12:09:54.756 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/change-password - 401 0 null 3.8837ms
+2026-06-14 12:10:27.824 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/register - application/json 80
+2026-06-14 12:10:27.826 +05:00 [INF] Запрос: POST /api/auth/register
+2026-06-14 12:10:27.826 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 12:10:27.827 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Application.DTOs.Auth.RegisterDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:10:27.839 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:10:27.892 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 12:10:27.892 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:10:27.896 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?', @p12='?' (DbType = Boolean), @p13='?', @p14='?' (DbType = DateTime), @p15='?', @p16='?' (DbType = Boolean), @p17='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "Email", "EmailConfirmed", "FullName", "LockoutEnabled", "LockoutEnd", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "ResetCode", "ResetCodeExpiresAt", "SecurityStamp", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17);
+2026-06-14 12:10:27.897 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 12:10:27.898 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p='?', @p1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."UserId", a."RoleId"
+FROM "AspNetUserRoles" AS a
+WHERE a."UserId" = @p AND a."RoleId" = @p1
+LIMIT 1
+2026-06-14 12:10:27.898 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 12:10:27.899 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 12:10:27.900 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:10:27.905 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?', @p19='?', @p2='?' (DbType = Int32), @p3='?', @p20='?', @p4='?', @p5='?' (DbType = Boolean), @p6='?', @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTime), @p9='?', @p10='?', @p11='?', @p12='?', @p13='?' (DbType = Boolean), @p14='?', @p15='?' (DbType = DateTime), @p16='?', @p17='?' (DbType = Boolean), @p18='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUserRoles" ("RoleId", "UserId")
+VALUES (@p0, @p1);
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p2, "ConcurrencyStamp" = @p3, "Email" = @p4, "EmailConfirmed" = @p5, "FullName" = @p6, "LockoutEnabled" = @p7, "LockoutEnd" = @p8, "NormalizedEmail" = @p9, "NormalizedUserName" = @p10, "PasswordHash" = @p11, "PhoneNumber" = @p12, "PhoneNumberConfirmed" = @p13, "ResetCode" = @p14, "ResetCodeExpiresAt" = @p15, "SecurityStamp" = @p16, "TwoFactorEnabled" = @p17, "UserName" = @p18
+WHERE "Id" = @p19 AND "ConcurrencyStamp" = @p20;
+2026-06-14 12:10:27.906 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-06-14 12:10:27.906 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Register (WebApi) in 79.1202ms
+2026-06-14 12:10:27.907 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 12:10:27.907 +05:00 [INF] Ответ: 200 для /api/auth/register
+2026-06-14 12:10:27.907 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/register - 200 null text/plain; charset=utf-8 82.9386ms
+2026-06-14 12:10:39.407 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/login - application/json 55
+2026-06-14 12:10:39.408 +05:00 [INF] Запрос: POST /api/auth/login
+2026-06-14 12:10:39.408 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:10:39.408 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Application.DTOs.Auth.LoginDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:10:39.412 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:10:39.471 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 12:10:39.472 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-14 12:10:39.472 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Login (WebApi) in 63.287ms
+2026-06-14 12:10:39.472 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 12:10:39.472 +05:00 [INF] Ответ: 200 для /api/auth/login
+2026-06-14 12:10:39.472 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/login - 200 null application/json; charset=utf-8 64.6748ms
+2026-06-14 12:11:22.568 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/change-password - application/json 90
+2026-06-14 12:11:22.570 +05:00 [INF] Запрос: POST /api/auth/change-password
+2026-06-14 12:11:22.577 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.ChangePassword (WebApi)'
+2026-06-14 12:11:22.584 +05:00 [INF] Route matched with {action = "ChangePassword", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ChangePassword(Application.DTOs.Auth.ChangePasswordDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 12:11:22.599 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@p='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."Id" = @p
+LIMIT 1
+2026-06-14 12:11:22.681 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 12:11:22.681 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 12:11:22.684 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@p17='?', @p0='?' (DbType = Int32), @p1='?', @p18='?', @p2='?', @p3='?' (DbType = Boolean), @p4='?', @p5='?' (DbType = Boolean), @p6='?' (DbType = DateTime), @p7='?', @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Boolean), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?' (DbType = Boolean), @p16='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "ConcurrencyStamp" = @p1, "Email" = @p2, "EmailConfirmed" = @p3, "FullName" = @p4, "LockoutEnabled" = @p5, "LockoutEnd" = @p6, "NormalizedEmail" = @p7, "NormalizedUserName" = @p8, "PasswordHash" = @p9, "PhoneNumber" = @p10, "PhoneNumberConfirmed" = @p11, "ResetCode" = @p12, "ResetCodeExpiresAt" = @p13, "SecurityStamp" = @p14, "TwoFactorEnabled" = @p15, "UserName" = @p16
+WHERE "Id" = @p17 AND "ConcurrencyStamp" = @p18;
+2026-06-14 12:11:22.685 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-06-14 12:11:22.685 +05:00 [INF] Executed action WebApi.Controllers.AuthController.ChangePassword (WebApi) in 100.9223ms
+2026-06-14 12:11:22.685 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.ChangePassword (WebApi)'
+2026-06-14 12:11:22.685 +05:00 [INF] Ответ: 200 для /api/auth/change-password
+2026-06-14 12:11:22.685 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/change-password - 200 null text/plain; charset=utf-8 117.568ms
+2026-06-14 14:57:43.262 +05:00 [INF] User profile is available. Using '/Users/burble/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-06-14 14:57:44.144 +05:00 [INF] Executed DbCommand (68ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 14:57:44.181 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 14:57:44.182 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 14:57:44.188 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 14:57:44.249 +05:00 [INF] Now listening on: http://localhost:5129
+2026-06-14 14:57:44.250 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-14 14:57:44.250 +05:00 [INF] Hosting environment: Development
+2026-06-14 14:57:44.250 +05:00 [INF] Content root path: /Applications/Ahmad/C#/DotNet/exam10/WebApi
+2026-06-14 14:57:45.942 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/ - null null
+2026-06-14 14:57:45.969 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-06-14 14:57:45.970 +05:00 [INF] Запрос: GET /
+2026-06-14 14:57:45.983 +05:00 [INF] Ответ: 404 для /
+2026-06-14 14:57:45.985 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/ - 404 0 null 43.9828ms
+2026-06-14 14:57:45.986 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5129/, Response status code: 404
+2026-06-14 14:57:52.135 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-06-14 14:57:52.184 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 304 null null 49.4852ms
+2026-06-14 14:57:52.191 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - null null
+2026-06-14 14:57:52.191 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.css - null null
+2026-06-14 14:57:52.191 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - null null
+2026-06-14 14:57:52.197 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - 304 null null 5.3815ms
+2026-06-14 14:57:52.197 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.css - 304 null null 5.4537ms
+2026-06-14 14:57:52.215 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 24.6746ms
+2026-06-14 14:57:52.367 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - null null
+2026-06-14 14:57:52.367 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.js - null null
+2026-06-14 14:57:52.368 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.js - 304 null null 0.8609ms
+2026-06-14 14:57:52.369 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - 304 null null 1.8053ms
+2026-06-14 14:57:52.977 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-06-14 14:57:53.089 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 111.2421ms
+2026-06-14 14:58:27.904 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/register - application/json 84
+2026-06-14 14:58:27.909 +05:00 [INF] Запрос: POST /api/auth/register
+2026-06-14 14:58:27.915 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 14:58:27.933 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Application.DTOs.Auth.RegisterDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 14:58:27.951 +05:00 [INF] Попытка регистрации пользователя с email ahmad@gmail.com
+2026-06-14 14:58:27.987 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 14:58:27.987 +05:00 [WRN] Регистрация не удалась: email ahmad@gmail.com уже занят
+2026-06-14 14:58:27.991 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-06-14 14:58:27.993 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Register (WebApi) in 57.9136ms
+2026-06-14 14:58:27.993 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 14:58:27.994 +05:00 [INF] Ответ: 400 для /api/auth/register
+2026-06-14 14:58:27.996 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/register - 400 null text/plain; charset=utf-8 91.4352ms
+2026-06-14 14:58:33.604 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/register - application/json 85
+2026-06-14 14:58:33.608 +05:00 [INF] Запрос: POST /api/auth/register
+2026-06-14 14:58:33.613 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 14:58:33.613 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Application.DTOs.Auth.RegisterDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 14:58:33.619 +05:00 [INF] Попытка регистрации пользователя с email ahmadd@gmail.com
+2026-06-14 14:58:33.634 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 14:58:33.636 +05:00 [WRN] Регистрация не удалась для email ahmadd@gmail.com: Passwords must have at least one uppercase ('A'-'Z').
+2026-06-14 14:58:33.636 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2026-06-14 14:58:33.636 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Register (WebApi) in 22.7839ms
+2026-06-14 14:58:33.636 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 14:58:33.636 +05:00 [INF] Ответ: 400 для /api/auth/register
+2026-06-14 14:58:33.637 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/register - 400 null text/plain; charset=utf-8 33.0214ms
+2026-06-14 14:58:40.620 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/register - application/json 85
+2026-06-14 14:58:40.621 +05:00 [INF] Запрос: POST /api/auth/register
+2026-06-14 14:58:40.622 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 14:58:40.622 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Application.DTOs.Auth.RegisterDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 14:58:40.633 +05:00 [INF] Попытка регистрации пользователя с email ahmadd@gmail.com
+2026-06-14 14:58:40.634 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 14:58:40.694 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 14:58:40.697 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 14:58:40.749 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?', @p12='?' (DbType = Boolean), @p13='?', @p14='?' (DbType = DateTime), @p15='?', @p16='?' (DbType = Boolean), @p17='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "Email", "EmailConfirmed", "FullName", "LockoutEnabled", "LockoutEnd", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "ResetCode", "ResetCodeExpiresAt", "SecurityStamp", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17);
+2026-06-14 14:58:40.757 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 14:58:40.768 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@p='?', @p1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."UserId", a."RoleId"
+FROM "AspNetUserRoles" AS a
+WHERE a."UserId" = @p AND a."RoleId" = @p1
+LIMIT 1
+2026-06-14 14:58:40.770 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 14:58:40.775 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 14:58:40.776 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 14:58:40.794 +05:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?', @p1='?', @p19='?', @p2='?' (DbType = Int32), @p3='?', @p20='?', @p4='?', @p5='?' (DbType = Boolean), @p6='?', @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTime), @p9='?', @p10='?', @p11='?', @p12='?', @p13='?' (DbType = Boolean), @p14='?', @p15='?' (DbType = DateTime), @p16='?', @p17='?' (DbType = Boolean), @p18='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUserRoles" ("RoleId", "UserId")
+VALUES (@p0, @p1);
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p2, "ConcurrencyStamp" = @p3, "Email" = @p4, "EmailConfirmed" = @p5, "FullName" = @p6, "LockoutEnabled" = @p7, "LockoutEnd" = @p8, "NormalizedEmail" = @p9, "NormalizedUserName" = @p10, "PasswordHash" = @p11, "PhoneNumber" = @p12, "PhoneNumberConfirmed" = @p13, "ResetCode" = @p14, "ResetCodeExpiresAt" = @p15, "SecurityStamp" = @p16, "TwoFactorEnabled" = @p17, "UserName" = @p18
+WHERE "Id" = @p19 AND "ConcurrencyStamp" = @p20;
+2026-06-14 14:58:40.801 +05:00 [INF] Пользователь ahmadd@gmail.com успешно зарегистрирован
+2026-06-14 14:58:40.801 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-06-14 14:58:40.801 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Register (WebApi) in 176.6102ms
+2026-06-14 14:58:40.801 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 14:58:40.801 +05:00 [INF] Ответ: 200 для /api/auth/register
+2026-06-14 14:58:40.802 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/register - 200 null text/plain; charset=utf-8 181.4721ms
+2026-06-14 14:59:14.870 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/login - application/json 59
+2026-06-14 14:59:14.871 +05:00 [INF] Запрос: POST /api/auth/login
+2026-06-14 14:59:14.871 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 14:59:14.896 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Application.DTOs.Auth.LoginDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 14:59:14.903 +05:00 [INF] Попытка входа для email ahmadd@gmail.com
+2026-06-14 14:59:14.904 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 14:59:14.987 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 14:59:14.997 +05:00 [INF] Пользователь ahmadd@gmail.com успешно вошёл в систему
+2026-06-14 14:59:14.997 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-14 14:59:15.000 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Login (WebApi) in 103.6543ms
+2026-06-14 14:59:15.000 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 14:59:15.000 +05:00 [INF] Ответ: 200 для /api/auth/login
+2026-06-14 14:59:15.000 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/login - 200 null application/json; charset=utf-8 130.4528ms
+2026-06-14 14:59:34.764 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/users - null null
+2026-06-14 14:59:34.766 +05:00 [INF] Запрос: GET /api/users
+2026-06-14 14:59:34.773 +05:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-06-14 14:59:34.777 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 14:59:34.778 +05:00 [INF] Ответ: 401 для /api/users
+2026-06-14 14:59:34.778 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/users - 401 0 null 13.9168ms
+2026-06-14 15:00:36.155 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/register - application/json 79
+2026-06-14 15:00:36.156 +05:00 [INF] Запрос: POST /api/auth/register
+2026-06-14 15:00:36.157 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 15:00:36.157 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Application.DTOs.Auth.RegisterDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 15:00:36.159 +05:00 [INF] Попытка регистрации пользователя с email usertest@gmail.com
+2026-06-14 15:00:36.162 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:00:36.204 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 15:00:36.205 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:00:36.207 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = Boolean), @p5='?', @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?', @p12='?' (DbType = Boolean), @p13='?', @p14='?' (DbType = DateTime), @p15='?', @p16='?' (DbType = Boolean), @p17='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUsers" ("Id", "AccessFailedCount", "ConcurrencyStamp", "Email", "EmailConfirmed", "FullName", "LockoutEnabled", "LockoutEnd", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "ResetCode", "ResetCodeExpiresAt", "SecurityStamp", "TwoFactorEnabled", "UserName")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17);
+2026-06-14 15:00:36.208 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 15:00:36.210 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@p='?', @p1='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."UserId", a."RoleId"
+FROM "AspNetUserRoles" AS a
+WHERE a."UserId" = @p AND a."RoleId" = @p1
+LIMIT 1
+2026-06-14 15:00:36.210 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedRoleName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedRoleName
+LIMIT 2
+2026-06-14 15:00:36.211 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 15:00:36.212 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:00:36.216 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?', @p19='?', @p2='?' (DbType = Int32), @p3='?', @p20='?', @p4='?', @p5='?' (DbType = Boolean), @p6='?', @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTime), @p9='?', @p10='?', @p11='?', @p12='?', @p13='?' (DbType = Boolean), @p14='?', @p15='?' (DbType = DateTime), @p16='?', @p17='?' (DbType = Boolean), @p18='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "AspNetUserRoles" ("RoleId", "UserId")
+VALUES (@p0, @p1);
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p2, "ConcurrencyStamp" = @p3, "Email" = @p4, "EmailConfirmed" = @p5, "FullName" = @p6, "LockoutEnabled" = @p7, "LockoutEnd" = @p8, "NormalizedEmail" = @p9, "NormalizedUserName" = @p10, "PasswordHash" = @p11, "PhoneNumber" = @p12, "PhoneNumberConfirmed" = @p13, "ResetCode" = @p14, "ResetCodeExpiresAt" = @p15, "SecurityStamp" = @p16, "TwoFactorEnabled" = @p17, "UserName" = @p18
+WHERE "Id" = @p19 AND "ConcurrencyStamp" = @p20;
+2026-06-14 15:00:36.217 +05:00 [INF] Пользователь usertest@gmail.com успешно зарегистрирован
+2026-06-14 15:00:36.218 +05:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2026-06-14 15:00:36.218 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Register (WebApi) in 60.5991ms
+2026-06-14 15:00:36.218 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Register (WebApi)'
+2026-06-14 15:00:36.218 +05:00 [INF] Ответ: 200 для /api/auth/register
+2026-06-14 15:00:36.219 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/register - 200 null text/plain; charset=utf-8 63.5193ms
+2026-06-14 15:00:42.154 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/login - application/json 55
+2026-06-14 15:00:42.155 +05:00 [INF] Запрос: POST /api/auth/login
+2026-06-14 15:00:42.155 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 15:00:42.155 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Application.DTOs.Auth.LoginDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 15:00:42.156 +05:00 [INF] Попытка входа для email usertest@gmail.com
+2026-06-14 15:00:42.157 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:00:42.209 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 15:00:42.210 +05:00 [INF] Пользователь usertest@gmail.com успешно вошёл в систему
+2026-06-14 15:00:42.210 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-14 15:00:42.210 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Login (WebApi) in 54.9469ms
+2026-06-14 15:00:42.210 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 15:00:42.210 +05:00 [INF] Ответ: 200 для /api/auth/login
+2026-06-14 15:00:42.210 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/login - 200 null application/json; charset=utf-8 55.7723ms
+2026-06-14 15:01:03.590 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/users - null null
+2026-06-14 15:01:03.591 +05:00 [INF] Запрос: GET /api/users
+2026-06-14 15:01:03.614 +05:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-06-14 15:01:03.614 +05:00 [INF] AuthenticationScheme: Bearer was forbidden.
+2026-06-14 15:01:03.615 +05:00 [INF] Ответ: 403 для /api/users
+2026-06-14 15:01:03.615 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/users - 403 0 null 25.0711ms
+2026-06-14 15:01:26.281 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/users - null null
+2026-06-14 15:01:26.281 +05:00 [INF] Запрос: GET /api/users
+2026-06-14 15:01:26.282 +05:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-06-14 15:01:26.283 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 15:01:26.283 +05:00 [INF] Ответ: 401 для /api/users
+2026-06-14 15:01:26.283 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/users - 401 0 null 2.2232ms
+2026-06-14 15:02:38.106 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/forgot-password - application/json 31
+2026-06-14 15:02:38.107 +05:00 [INF] Запрос: POST /api/auth/forgot-password
+2026-06-14 15:02:38.108 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.ForgotPassword (WebApi)'
+2026-06-14 15:02:38.114 +05:00 [INF] Route matched with {action = "ForgotPassword", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ForgotPassword(Application.DTOs.Auth.ForgotPasswordDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 15:02:38.119 +05:00 [INF] Запрос восстановления пароля для email ahmad.61@gmail.com
+2026-06-14 15:02:38.122 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:02:38.124 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedUserName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedUserName" = @normalizedUserName
+LIMIT 1
+2026-06-14 15:02:38.125 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:02:38.129 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@p17='?', @p0='?' (DbType = Int32), @p1='?', @p18='?', @p2='?', @p3='?' (DbType = Boolean), @p4='?', @p5='?' (DbType = Boolean), @p6='?' (DbType = DateTime), @p7='?', @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Boolean), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?' (DbType = Boolean), @p16='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "AspNetUsers" SET "AccessFailedCount" = @p0, "ConcurrencyStamp" = @p1, "Email" = @p2, "EmailConfirmed" = @p3, "FullName" = @p4, "LockoutEnabled" = @p5, "LockoutEnd" = @p6, "NormalizedEmail" = @p7, "NormalizedUserName" = @p8, "PasswordHash" = @p9, "PhoneNumber" = @p10, "PhoneNumberConfirmed" = @p11, "ResetCode" = @p12, "ResetCodeExpiresAt" = @p13, "SecurityStamp" = @p14, "TwoFactorEnabled" = @p15, "UserName" = @p16
+WHERE "Id" = @p17 AND "ConcurrencyStamp" = @p18;
+2026-06-14 15:02:39.520 +05:00 [INF] Executed action WebApi.Controllers.AuthController.ForgotPassword (WebApi) in 1405.3177ms
+2026-06-14 15:02:39.520 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.ForgotPassword (WebApi)'
+2026-06-14 15:02:39.520 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Net.Mail.SmtpException: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.<SendAsync>g__SendAndCheck|0_0[TIOAdapter](SmtpConnection conn, CancellationToken cancellationToken)
+   at System.Net.Mail.SmtpTransport.SendMailAsync[TIOAdapter](MailAddress sender, MailAddressCollection recipients, String deliveryNotify, Boolean allowUnicode, CancellationToken cancellationToken)
+   at System.Net.Mail.SmtpClient.SendAsyncInternal[TIOAdapter](MailMessage message, Boolean invokeSendCompleted, Object userToken, Boolean forceWrapExceptions, CancellationToken cancellationToken)
+   at System.Net.Mail.SmtpClient.<SendMailAsync>g__WaitAndRethrowIfNeeded|75_0(Task`1 task)
+   at Infrastructure.Email.EmailService.SendEmailAsync(String toEmail, String subject, String body) in /Applications/Ahmad/C#/DotNet/exam10/Infrastructure/Email/EmailService.cs:line 32
+   at Application.Services.AuthService.ForgotPasswordAsync(ForgotPasswordDto dto) in /Applications/Ahmad/C#/DotNet/exam10/Application/Services/AuthService.cs:line 137
+   at WebApi.Controllers.AuthController.ForgotPassword(ForgotPasswordDto dto) in /Applications/Ahmad/C#/DotNet/exam10/WebApi/Controllers/AuthController.cs:line 62
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at WebApi.Middleware.LoggingMiddleware.InvokeAsync(HttpContext context) in /Applications/Ahmad/C#/DotNet/exam10/WebApi/MIddleware/LoggingMiddleware.cs:line 9
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-14 15:02:39.540 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/forgot-password - 500 null text/plain; charset=utf-8 1434.4042ms
+2026-06-14 15:04:31.143 +05:00 [INF] User profile is available. Using '/Users/burble/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-06-14 15:04:31.732 +05:00 [INF] Executed DbCommand (25ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 15:04:31.768 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 15:04:31.769 +05:00 [INF] Executed DbCommand (0ms) [Parameters=[@normalizedName='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."ConcurrencyStamp", a."Name", a."NormalizedName"
+FROM "AspNetRoles" AS a
+WHERE a."NormalizedName" = @normalizedName
+LIMIT 1
+2026-06-14 15:04:31.776 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:04:31.835 +05:00 [INF] Now listening on: http://localhost:5129
+2026-06-14 15:04:31.835 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-14 15:04:31.835 +05:00 [INF] Hosting environment: Development
+2026-06-14 15:04:31.835 +05:00 [INF] Content root path: /Applications/Ahmad/C#/DotNet/exam10/WebApi
+2026-06-14 15:04:36.713 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/ - null null
+2026-06-14 15:04:36.741 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-06-14 15:04:36.742 +05:00 [INF] Запрос: GET /
+2026-06-14 15:04:36.754 +05:00 [INF] Ответ: 404 для /
+2026-06-14 15:04:36.757 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/ - 404 0 null 44.7742ms
+2026-06-14 15:04:36.758 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5129/, Response status code: 404
+2026-06-14 15:04:39.604 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-06-14 15:04:39.664 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 304 null null 60.3612ms
+2026-06-14 15:04:39.674 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.css - null null
+2026-06-14 15:04:39.675 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - null null
+2026-06-14 15:04:39.675 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - null null
+2026-06-14 15:04:39.689 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - 304 null null 14.1197ms
+2026-06-14 15:04:39.689 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.css - 304 null null 14.2575ms
+2026-06-14 15:04:39.695 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - 304 null null 19.8796ms
+2026-06-14 15:04:39.852 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - null null
+2026-06-14 15:04:39.853 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - 304 null null 1.5111ms
+2026-06-14 15:04:39.853 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.js - null null
+2026-06-14 15:04:39.855 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.js - 304 null null 1.1892ms
+2026-06-14 15:04:40.395 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-06-14 15:04:40.486 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 90.3644ms
+2026-06-14 15:04:51.538 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/users - null null
+2026-06-14 15:04:51.544 +05:00 [INF] Запрос: GET /api/users
+2026-06-14 15:04:51.552 +05:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-06-14 15:04:51.561 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 15:04:51.562 +05:00 [INF] Ответ: 401 для /api/users
+2026-06-14 15:04:51.563 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/users - 401 0 null 24.8209ms
+2026-06-14 15:05:23.274 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/login - application/json 59
+2026-06-14 15:05:23.280 +05:00 [INF] Запрос: POST /api/auth/login
+2026-06-14 15:05:23.285 +05:00 [INF] Executing endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 15:05:23.310 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Application.DTOs.Auth.LoginDto) on controller WebApi.Controllers.AuthController (WebApi).
+2026-06-14 15:05:23.351 +05:00 [INF] Попытка входа для email ahmadd@gmail.com
+2026-06-14 15:05:23.388 +05:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedEmail='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."AccessFailedCount", a."ConcurrencyStamp", a."Email", a."EmailConfirmed", a."FullName", a."LockoutEnabled", a."LockoutEnd", a."NormalizedEmail", a."NormalizedUserName", a."PasswordHash", a."PhoneNumber", a."PhoneNumberConfirmed", a."ResetCode", a."ResetCodeExpiresAt", a."SecurityStamp", a."TwoFactorEnabled", a."UserName"
+FROM "AspNetUsers" AS a
+WHERE a."NormalizedEmail" = @normalizedEmail
+LIMIT 2
+2026-06-14 15:05:23.463 +05:00 [INF] Executed DbCommand (3ms) [Parameters=[@userId='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT a0."Name"
+FROM "AspNetUserRoles" AS a
+INNER JOIN "AspNetRoles" AS a0 ON a."RoleId" = a0."Id"
+WHERE a."UserId" = @userId
+2026-06-14 15:05:23.475 +05:00 [INF] Пользователь ahmadd@gmail.com успешно вошёл в систему
+2026-06-14 15:05:23.478 +05:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-06-14 15:05:23.482 +05:00 [INF] Executed action WebApi.Controllers.AuthController.Login (WebApi) in 170.0171ms
+2026-06-14 15:05:23.482 +05:00 [INF] Executed endpoint 'WebApi.Controllers.AuthController.Login (WebApi)'
+2026-06-14 15:05:23.483 +05:00 [INF] Ответ: 200 для /api/auth/login
+2026-06-14 15:05:23.485 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/login - 200 null application/json; charset=utf-8 211.4463ms
+2026-06-14 15:05:46.561 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/api/users - null null
+2026-06-14 15:05:46.563 +05:00 [INF] Запрос: GET /api/users
+2026-06-14 15:05:46.565 +05:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2026-06-14 15:05:46.566 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 15:05:46.566 +05:00 [INF] Ответ: 401 для /api/users
+2026-06-14 15:05:46.566 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/api/users - 401 0 null 5.0222ms
+2026-06-14 15:06:20.471 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5129/api/auth/change-password - application/json 95
+2026-06-14 15:06:20.475 +05:00 [INF] Запрос: POST /api/auth/change-password
+2026-06-14 15:06:20.479 +05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-14 15:06:20.479 +05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-14 15:06:20.480 +05:00 [INF] Ответ: 401 для /api/auth/change-password
+2026-06-14 15:06:20.480 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5129/api/auth/change-password - 401 0 null 8.5174ms
+2026-06-14 15:19:20.682 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.html - null null
+2026-06-14 15:19:20.685 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.html - 304 null null 3.2932ms
+2026-06-14 15:19:20.710 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.css - null null
+2026-06-14 15:19:20.710 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - null null
+2026-06-14 15:19:20.710 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - null null
+2026-06-14 15:19:20.711 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.css - 304 null null 1.2305ms
+2026-06-14 15:19:20.711 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui.css - 304 null null 0.7469ms
+2026-06-14 15:19:20.712 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-bundle.js - 304 null null 2.2225ms
+2026-06-14 15:19:20.712 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - null null
+2026-06-14 15:19:20.721 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/swagger-ui-standalone-preset.js - 304 null null 8.2607ms
+2026-06-14 15:19:20.712 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/index.js - null null
+2026-06-14 15:19:20.728 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/index.js - 304 null null 15.9289ms
+2026-06-14 15:19:21.246 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - null null
+2026-06-14 15:19:21.253 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5129/swagger/favicon-32x32.png - null null
+2026-06-14 15:19:21.255 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/favicon-32x32.png - 304 null null 2.8632ms
+2026-06-14 15:19:21.323 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5129/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 77.612ms
+2026-06-14 16:48:31.806 +05:00 [INF] Application is shutting down...

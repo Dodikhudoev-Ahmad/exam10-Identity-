@@ -1,0 +1,12 @@
+/Applications/Ahmad/C#/DotNet/exam10/Domain/bin/Debug/net10.0/Domain.deps.json
+/Applications/Ahmad/C#/DotNet/exam10/Domain/bin/Debug/net10.0/Domain.dll
+/Applications/Ahmad/C#/DotNet/exam10/Domain/bin/Debug/net10.0/Domain.pdb
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/Domain.csproj.AssemblyReference.cache
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/Domain.AssemblyInfoInputs.cache
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/Domain.AssemblyInfo.cs
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/Domain.csproj.CoreCompileInputs.cache
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/Domain.dll
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/refint/Domain.dll
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/Domain.pdb
+/Applications/Ahmad/C#/DotNet/exam10/Domain/obj/Debug/net10.0/ref/Domain.dll

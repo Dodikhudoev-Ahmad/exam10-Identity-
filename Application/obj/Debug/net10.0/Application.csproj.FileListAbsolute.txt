@@ -1,0 +1,15 @@
+/Applications/Ahmad/C#/DotNet/exam10/Application/bin/Debug/net10.0/Application.deps.json
+/Applications/Ahmad/C#/DotNet/exam10/Application/bin/Debug/net10.0/Application.dll
+/Applications/Ahmad/C#/DotNet/exam10/Application/bin/Debug/net10.0/Application.pdb
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Application.AssemblyInfoInputs.cache
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Application.AssemblyInfo.cs
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Application.csproj.CoreCompileInputs.cache
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Application.dll
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/refint/Application.dll
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Application.pdb
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/ref/Application.dll
+/Applications/Ahmad/C#/DotNet/exam10/Application/bin/Debug/net10.0/Domain.dll
+/Applications/Ahmad/C#/DotNet/exam10/Application/bin/Debug/net10.0/Domain.pdb
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Application.csproj.AssemblyReference.cache
+/Applications/Ahmad/C#/DotNet/exam10/Application/obj/Debug/net10.0/Applicat.44B5EDA2.Up2Date
